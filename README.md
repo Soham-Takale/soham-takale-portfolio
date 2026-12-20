@@ -1,6 +1,7 @@
 # Soham Takale - Portfolio
 
-A responsive personal portfolio built with React and Vite.
+An Enthusiastic Individual In The Industry Of Prompt Engineering And Artificial Intelligence 
+Founder: Team Alum
 
 ## Development
 
